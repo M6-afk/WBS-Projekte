@@ -1,0 +1,115 @@
+* { 
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5eedc;
+    color: #333;
+    line-height: 1.8;
+}
+
+
+header {
+    background-color: #002b2d;
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+nav {
+    margin-bottom: 25px;
+}
+
+nav a {
+    color: #f1c40f;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 20px;
+    font-size: 1.1rem;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.container {
+    max-width: 900px; 
+    margin: 0 auto;
+    background-color: white;
+    padding: 40px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+
+h2 {
+    margin-top: 40px;
+    margin-bottom: 20px;
+    color: #002b2d;
+    border-bottom: 2px solid #f1c40f;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+p {
+    margin-bottom: 20px;
+    font-size: 1.05rem;
+}
+
+.dog-item {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 40px;
+    padding: 20px;
+    border-bottom: 1px solid #eee;
+    flex-wrap: wrap; 
+}
+
+.dog-item img {
+    border-radius: 15px;
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    flex-shrink: 0;
+    box-shadow: 2px 2px 10px rgba(0,0,0,0.1);
+}
+
+
+fieldset {
+    padding: 25px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    margin-top: 50px;
+    background-color: #fafafa;
+}
+
+legend {
+    font-weight: bold;
+    padding: 0 10px;
+    color: #002b2d;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* 7. FUSSZEILE */
+footer {
+    text-align: center;
+    padding: 50px;
+    background-color: #002b2d;
+    color: white;
+    margin-top: 60px;
+    font-size: 0.9rem;
+}
